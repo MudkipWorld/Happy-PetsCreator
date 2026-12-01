@@ -1,9 +1,10 @@
-[gd_scene format=3 uid="uid://ac4r19jv1wf5j"]
+[gd_scene format=3 uid="uid://c4r2ajv1wf5j"]
 
 [ext_resource type="Script" uid="uid://tei166ghidg" path="res://scripts/ui/tabs/turkey_tab.gd" id="1_mnf7r"]
 [ext_resource type="Texture2D" uid="uid://bv3qthbu556tf" path="res://assets/placeholder/turkey/Tail.png" id="2_b2zfv"]
 [ext_resource type="Texture2D" uid="uid://qfpa7u8ofmn7" path="res://assets/placeholder/turkey/Tail Inner.png" id="3_aau58"]
 [ext_resource type="Texture2D" uid="uid://c33cpe8c8ibop" path="res://assets/placeholder/turkey/Legs.png" id="4_dddwf"]
+[ext_resource type="Texture2D" uid="uid://cp5l6av678iyb" path="res://assets/placeholder/turkey/Legs2.png" id="4_frylr"]
 [ext_resource type="Texture2D" uid="uid://d1hly33o28rsp" path="res://assets/placeholder/turkey/Body Feathers.png" id="5_nzffj"]
 [ext_resource type="Texture2D" uid="uid://bc7ktp1x3jmkf" path="res://assets/placeholder/turkey/Body.png" id="6_9d3p9"]
 [ext_resource type="Texture2D" uid="uid://lfskfnk3id35" path="res://assets/placeholder/turkey/Head.png" id="7_49l4r"]
@@ -75,6 +76,26 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("3_aau58")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Legs2" type="TextureRect" parent="Control" unique_id=12808571]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_frylr")
 expand_mode = 1
 stretch_mode = 5
 

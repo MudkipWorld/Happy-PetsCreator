@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Happypets_creator"
-config/version="0.3"
+config/version="0.4.1"
 run/main_scene="uid://tw3uugohgxnl"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://pdsnmmsgi3mb"

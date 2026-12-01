@@ -14,7 +14,8 @@ func recolor_part():
 	if selected_data is not Attirbute.TurkeyAttirbutes: return
 	%Tail.self_modulate = selected_data.base_layers['tail']
 	%Body.self_modulate = selected_data.base_layers['body']
-	%Legs.self_modulate = selected_data.base_layers['leg']
+	%Legs.self_modulate = selected_data.color_layers['legDark']
+	%Legs2.self_modulate = selected_data.base_layers['foot']
 	%Head.self_modulate = selected_data.base_layers['head']
 	%Mouth.self_modulate = selected_data.base_layers['mouth']
 	
