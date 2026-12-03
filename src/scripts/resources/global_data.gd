@@ -32,7 +32,10 @@ enum PetType {
 	GreatDane,
 	Birman,
 	MiffedKitty,
-	Munchkin
+	Munchkin,
+	Penguin,
+	SnowLeopard,
+	BigCat,
 }
 
 static var pet_map : Dictionary[GlobalData.PetType, Dictionary] = {
@@ -73,6 +76,10 @@ static var pet_map : Dictionary[GlobalData.PetType, Dictionary] = {
 	PetType.Birman : {'attribute' : Attirbute.BirmanAttirbutes, 'pets_data' : [], 'name' : 'birman'},
 	PetType.MiffedKitty : {'attribute' : Attirbute.MiffedKittyAttirbutes, 'pets_data' : [], 'name' : 'miffed_kitty'},
 	PetType.Munchkin : {'attribute' : Attirbute.MunchkinAttirbutes, 'pets_data' : [], 'name' : 'munchkin'},
+	
+	PetType.Penguin : {'attribute' : Attirbute.PenguinAttirbutes, 'pets_data' : [], 'name' : 'penguin'},
+	PetType.SnowLeopard : {'attribute' : Attirbute.SnowLeopardAttirbutes, 'pets_data' : [], 'name' : 'snow_leopard'},
+	PetType.BigCat : {'attribute' : Attirbute.BigCatAttirbutes, 'pets_data' : [], 'name' : 'big_cat'},
 }
 
 static var add_to_ui : Node

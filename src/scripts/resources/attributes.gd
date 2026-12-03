@@ -1780,3 +1780,147 @@ class MunchkinAttirbutes extends Attirbute:
 			'__form' : ['default'],
 			'spotType' : ['default'],
 		}
+
+class PenguinAttirbutes extends Attirbute:
+	
+	static var base : Dictionary = {
+		'bodyDark' : Color.WHITE,
+		#'tail' : Color.WHITE,
+		'foot' : Color.WHITE,
+		'nose' : Color.HOT_PINK,
+		'mouth' : Color.DIM_GRAY,
+		}
+	
+	static var colors : Dictionary = {
+		#'eyeBrow': Color.WHITE,
+		'beak': Color.WHITE,
+		'eyeShadow' : Color.DIM_GRAY,
+		'eyeLid': Color.DIM_GRAY,
+		'bodyWhite': Color.DIM_GRAY,
+		#'bodyDark': Color.HOT_PINK,
+		'wing': Color.DIM_GRAY,
+		'tuft': Color.DIM_GRAY,
+		'tailShadow': Color.WHITE,
+		'tailHilite': Color.DIM_GRAY,
+		
+		'pupil' : Color.DARK_BLUE,
+		'iris' : Color.BLUE,
+	}
+	
+	static var att : Dictionary ={}
+	
+	static var pet_types : Dictionary = {
+			'__form' : ['default'],
+		}
+	
+	func _init() -> void:
+		base_layers = base.duplicate(true)
+		color_layers.merge(colors, true)
+		attributes.merge(att, true)
+
+class SnowLeopardAttirbutes extends Attirbute:
+	
+	static var base : Dictionary = {
+		'fur' : Color.WHITE,
+		'body' : Color.WHITE,
+		#'head' : Color.WHITE,
+		#'tail' : Color.WHITE,
+		#'foot' : Color.WHITE,
+		#'cheeks': Color.DIM_GRAY,
+		'nose' : Color.HOT_PINK,
+		'mouth' : Color.DIM_GRAY,
+		'toes': Color.DIM_GRAY,
+		}
+	
+	static var colors : Dictionary = {
+		'earInner': Color.HOT_PINK,
+		'furlight': Color.WHITE,
+		'eyeShadow' : Color.DIM_GRAY,
+		'eyeback': Color.DIM_GRAY,
+		'smallspots': Color.DIM_GRAY,
+		'bigspots': Color.HOT_PINK,
+		'splotches': Color.DIM_GRAY,
+		'furshadow': Color.WHITE,
+		'furlightshadow': Color.DIM_GRAY,
+		'pupil' : Color.DARK_BLUE,
+		'iris' : Color.BLUE,
+	}
+	
+	static var att : Dictionary = {
+		'smallspots' : 0,
+		'bigspots' : 0,
+		'splotches' : 0,
+		'tailShort' : 0,
+		'tailLong' : 0,
+	}
+	
+	static var pet_types : Dictionary = {
+			'__form' : ['default'],
+			'earType' : ['tuft','round'],
+			'cheeks' : ['tiger','lion']
+		}
+	
+	func _init() -> void:
+		base_layers = base.duplicate(true)
+		color_layers.merge(colors, true)
+		attributes.merge(att, true)
+
+class BigCatAttirbutes extends Attirbute:
+	
+	static var base : Dictionary = {
+		'fur': Color.WHITE,
+		'body' : Color.WHITE,
+		#'head' : Color.WHITE,
+		#'tail' : Color.WHITE,
+		#'foot' : Color.WHITE,
+		#'cheeks': Color.DIM_GRAY,
+		'nose' : Color.HOT_PINK,
+		'mouth' : Color.DIM_GRAY,
+		'toes': Color.DIM_GRAY,
+		}
+	
+	static var colors : Dictionary = {
+		#'eyeBrow': Color.WHITE,
+		'earInner': Color.HOT_PINK,
+		'furlight': Color.WHITE,
+		'eyeShadow' : Color.DIM_GRAY,
+		'eyeback': Color.DIM_GRAY,
+		'smallspots': Color.DIM_GRAY,
+		'bigspots': Color.HOT_PINK,
+		'splotches': Color.DIM_GRAY,
+		'furshadow': Color.WHITE,
+		'furlightshadow': Color.DIM_GRAY,
+		'stripes': Color.DIM_GRAY,
+		'pupil' : Color.DARK_BLUE,
+		'iris' : Color.BLUE,
+		'manelight': Color.WHITE,
+		'tuft': Color.DIM_GRAY,
+		'manedark' : Color.DARK_BLUE,
+		'tuftdark' : Color.DARK_BLUE,
+		'tuftlight': Color.WHITE,
+		#'mane': Color.DIM_GRAY,
+		'hackles': Color.DIM_GRAY,
+		
+	}
+	
+	static var att : Dictionary = {
+		'smallspots' : 0,
+		'bigspots' : 0,
+		'splotches' : 0,
+		'tailShort' : 0,
+		#'tailLong' : 0,
+		'mane' : 0,
+		'stripes' : 0,
+		'sabertooth' : 0,
+	}
+	
+	static var pet_types : Dictionary = {
+			'__form' : ['default'],
+			'earType' : ['tuft','round'],
+			'cheeks' : ['tiger','lion', 'leopard']
+		}
+	
+	func _init() -> void:
+		base_layers = base.duplicate(true)
+		color_layers.merge(colors, true)
+		attributes.merge(att, true)
